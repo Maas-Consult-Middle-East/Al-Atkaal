@@ -1,0 +1,13 @@
+{
+ "doctype": "Report",
+ "name": "Win Loss Report",
+ "report_name": "Win Loss Report",
+ "module": "Atkaal",
+ "ref_doctype": "Quotation",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "disabled": 0,
+ "prepared_report": 0,
+ "add_total_row": 1,
+ "roles": [{"role": "Sales User"}, {"role": "Sales Manager"}]
+}

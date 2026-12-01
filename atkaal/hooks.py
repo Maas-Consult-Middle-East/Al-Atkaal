@@ -5,6 +5,16 @@ app_description = "Custom app for Al Atkaal"
 app_email = "frappe@maasconsult.co"
 app_license = "mit"
 
+after_install = "atkaal.setup.setup_custom_fields"
+after_migrate = "atkaal.setup.setup_custom_fields"
+
+doctype_js = {"Lead": "public/js/lead.js"}
+extend_doctype_class = {"Lead": ["atkaal.contacts.LeadContactMixin"]}
+override_whitelisted_methods = {
+	"erpnext.crm.doctype.lead.lead.make_opportunity": "atkaal.contacts.make_opportunity",
+	"erpnext.crm.doctype.lead.lead.make_quotation": "atkaal.contacts.make_quotation",
+}
+
 # Apps
 # ------------------
 
